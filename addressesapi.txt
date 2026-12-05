@@ -49,14 +49,18 @@
 104.19.112.219#Default
 104.19.126.187#Default
 104.19.149.168#Default
+104.19.162.206#Default
 104.19.181.168#Default
 104.19.192.78#Default
 104.19.195.146#Default
 104.19.204.228#Default
 104.19.235.173#Default
+104.19.26.244#Default
+104.19.32.41#Default
 104.19.38.145#Default
 104.19.4.97#Default
 104.19.43.217#Default
+104.19.49.52#Default
 104.19.50.2#Default
 104.19.70.141#Default
 104.19.75.17#Default
@@ -77,4 +81,5 @@
 162.159.46.31#Default
 172.64.82.228#Default
 198.41.211.24#Default
+198.41.222.17#Default
 198.41.222.76#Default
