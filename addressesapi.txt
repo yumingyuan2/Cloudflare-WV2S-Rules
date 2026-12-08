@@ -1,6 +1,7 @@
 104.16.104.16#Default
 104.16.145.33#Default
 104.16.243.88#Default
+104.17.116.7#Default
 104.17.150.162#Default
 104.17.207.232#Default
 104.18.105.19#Default
@@ -10,11 +11,15 @@
 104.19.183.100#Default
 104.19.21.80#Default
 104.19.26.11#Default
+104.19.30.231#Default
+104.19.4.109#Default
 104.19.43.216#Default
+104.19.44.120#Default
 104.19.72.225#Default
 162.159.128.113#Default
 162.159.128.34#Default
 162.159.128.41#Default
 162.159.128.90#Default
 162.159.160.235#Default
+172.67.84.224#Default
 198.41.211.133#Default
