@@ -6,7 +6,10 @@
 104.16.203.86#Default
 104.16.24.145#Default
 104.16.29.215#Default
+104.16.4.79#Default
+104.16.65.133#Default
 104.16.74.62#Default
+104.16.8.234#Default
 104.16.83.82#Default
 104.16.87.240#Default
 104.16.97.153#Default
@@ -23,8 +26,10 @@
 104.19.112.82#Default
 104.19.117.58#Default
 104.19.174.44#Default
+104.19.176.48#Default
 104.19.201.55#Default
 104.19.248.196#Default
+104.19.61.52#Default
 104.19.63.120#Default
 104.19.64.15#Default
 104.19.86.126#Default
@@ -42,6 +47,7 @@
 172.64.78.147#Default
 172.64.92.239#Default
 198.41.208.141#Default
+198.41.208.147#Default
 198.41.208.197#Default
 198.41.208.221#Default
 198.41.208.228#Default
@@ -54,12 +60,16 @@
 198.41.209.110#Default
 198.41.209.120#Default
 198.41.209.153#Default
+198.41.209.165#Default
 198.41.209.173#Default
 198.41.209.178#Default
+198.41.209.185#Default
 198.41.209.2#Default
 198.41.209.20#Default
+198.41.209.202#Default
 198.41.209.213#Default
 198.41.209.246#Default
+198.41.209.31#Default
 198.41.209.33#Default
 198.41.209.53#Default
 198.41.209.56#Default
